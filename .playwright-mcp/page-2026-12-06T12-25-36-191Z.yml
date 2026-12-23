@@ -1,0 +1,304 @@
+- generic [ref=f2e8]:
+  - generic [ref=f2e13]:
+    - generic [ref=f2e24]:
+      - button "Back" [ref=f2e27] [cursor=pointer]
+      - main [ref=f2e34]:
+        - generic [ref=f2e37]:
+          - img "Meta logo" [ref=f2e39]
+          - generic [ref=f2e47]:
+            - heading "Get started on Facebook with a Meta account" [level=1] [ref=f2e49]
+            - generic [ref=f2e51]: A Meta Account lets you access multiple Meta technologies, such as Facebook, easily and securely.
+          - generic [ref=f2e54]: All fields are required unless marked as optional.
+          - generic [ref=f2e59]:
+            - generic [ref=f2e60]: Name
+            - generic [ref=f2e68]:
+              - generic [ref=f2e72]:
+                - textbox "First name" [ref=f2e73]: Alex
+                - generic: First name
+              - generic [ref=f2e77]:
+                - textbox "Surname" [ref=f2e78]: Tester
+                - generic: Surname
+          - generic [ref=f2e82]:
+            - generic [ref=f2e86]:
+              - generic [ref=f2e87]: Date of birth
+              - button "Click for more information about entering date of birth" [ref=f2e90] [cursor=pointer]
+            - group "Date of birth" [ref=f2e321]:
+              - combobox "Select day" [ref=f2e325] [cursor=pointer]:
+                - generic [ref=f2e326]:
+                  - generic: Day
+                  - generic [ref=f2e581]: "12"
+              - combobox "Select month" [ref=f2e333] [cursor=pointer]:
+                - generic [ref=f2e334]:
+                  - generic: Month
+                  - generic [ref=f2e674]: June
+              - combobox "Select year" [expanded] [active] [ref=f2e341] [cursor=pointer]:
+                - generic [ref=f2e342]: Year
+          - generic [ref=f2e106]:
+            - generic [ref=f2e110]:
+              - generic [ref=f2e111]: Gender
+              - button "Click for more information about selecting gender" [ref=f2e114] [cursor=pointer]
+            - combobox "Gender" [ref=f2e122] [cursor=pointer]:
+              - generic [ref=f2e123]: Select your gender
+          - generic [ref=f2e129]:
+            - generic [ref=f2e133]:
+              - generic [ref=f2e134]: Mobile number or email address
+              - generic [ref=f2e144]:
+                - textbox "Mobile number or email address" [ref=f2e145]: alex.tester178265@gmail.com
+                - generic: Mobile number or email address
+            - generic [ref=f2e147]:
+              - text: You may receive notifications from us.
+              - link "Learn why we ask for your contact information" [ref=f2e148] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/297947214257999/?helpref=uf_share
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: Password
+            - generic [ref=f2e163]:
+              - textbox "Password" [ref=f2e164]: TestPass!7825
+              - generic: Password
+              - button "Show password" [ref=f2e352] [cursor=pointer]
+          - generic [ref=f2e170]:
+            - generic [ref=f2e173]:
+              - text: People who use our service may have uploaded your contact information to Facebook.
+              - link "Learn more" [ref=f2e174] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/637205020878504
+              - text: .
+            - generic [ref=f2e177]:
+              - text: By tapping Submit, you agree to create an account and to Facebook's
+              - link "Terms" [ref=f2e178] [cursor=pointer]:
+                - /url: https://www.facebook.com/terms.php
+              - text: ","
+              - link "Privacy Policy" [ref=f2e179] [cursor=pointer]:
+                - /url: https://www.facebook.com/policy.php
+              - text: and
+              - link "Cookies Policy" [ref=f2e180] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/cookies
+              - text: .
+            - generic [ref=f2e183]:
+              - text: The
+              - link "Privacy Policy" [ref=f2e184] [cursor=pointer]:
+                - /url: https://www.facebook.com/policy.php
+              - text: describes the ways we can use the information we collect when you create an account. For example, we use this information to provide, personalise and improve our products, including ads.
+          - generic [ref=f2e187]:
+            - button "Submit" [ref=f2e196] [cursor=pointer]
+            - button "I already have an account" [ref=f2e202] [cursor=pointer]
+    - contentinfo [ref=f2e208]:
+      - generic [ref=f2e217]:
+        - generic [ref=f2e219]:
+          - generic [ref=f2e220]: English (UK)
+          - link "हिन्दी" [ref=f2e224] [cursor=pointer]:
+            - /url: "#"
+          - link "اردو" [ref=f2e227] [cursor=pointer]:
+            - /url: "#"
+          - link "ਪੰਜਾਬੀ" [ref=f2e230] [cursor=pointer]:
+            - /url: "#"
+          - link "বাংলা" [ref=f2e233] [cursor=pointer]:
+            - /url: "#"
+          - link "ગુજરાતી" [ref=f2e236] [cursor=pointer]:
+            - /url: "#"
+          - link "मराठी" [ref=f2e239] [cursor=pointer]:
+            - /url: "#"
+          - link "More languages…" [ref=f2e242] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=f2e245]:
+          - link "Sign up" [ref=f2e248] [cursor=pointer]:
+            - /url: https://www.facebook.com/reg/
+          - link "Log in" [ref=f2e251] [cursor=pointer]:
+            - /url: https://www.facebook.com/login/
+          - link "Messenger" [ref=f2e254] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmessenger.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Facebook Lite" [ref=f2e257] [cursor=pointer]:
+            - /url: https://www.facebook.com/lite/
+          - link "Video" [ref=f2e260] [cursor=pointer]:
+            - /url: https://www.facebook.com/watch/
+          - link "Meta Pay" [ref=f2e263] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fabout.meta.com%2Ftechnologies%2Fmeta-pay&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta Store" [ref=f2e266] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta Quest" [ref=f2e269] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fquest%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Ray-Ban Meta" [ref=f2e272] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fai-glasses%2Fray-ban-meta%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta AI" [ref=f2e275] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.ai%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Muse" [ref=f2e278] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmuse.ai%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Instagram" [ref=f2e281] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Threads" [ref=f2e284] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.threads.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Privacy Policy" [ref=f2e287] [cursor=pointer]:
+            - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_page_footer
+          - link "Privacy Centre" [ref=f2e290] [cursor=pointer]:
+            - /url: https://www.facebook.com/privacy/center/?entry_point=facebook_page_footer
+          - link "About" [ref=f2e293] [cursor=pointer]:
+            - /url: https://www.facebook.com/about/
+          - link "Create ad" [ref=f2e296] [cursor=pointer]:
+            - /url: https://www.facebook.com/ad_campaign/landing.php?placement=pflo&campaign_id=402047449186&nav_source=unknown&extra_1=auto
+          - link "Create Page" [ref=f2e299] [cursor=pointer]:
+            - /url: https://www.facebook.com/pages/create/?ref_type=site_footer
+          - link "Developers" [ref=f2e302] [cursor=pointer]:
+            - /url: https://developers.facebook.com/?ref=pf
+          - link "Careers" [ref=f2e305] [cursor=pointer]:
+            - /url: https://www.facebook.com/careers/?ref=pf
+          - link "Cookies" [ref=f2e308] [cursor=pointer]:
+            - /url: https://www.facebook.com/policies/cookies/
+          - link "AdChoices" [ref=f2e311] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/568137493302217
+          - link "Terms" [ref=f2e314] [cursor=pointer]:
+            - /url: https://www.facebook.com/policies?ref=pf
+          - link "Help" [ref=f2e317] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/?ref=pf
+          - link "Contact uploading and non-users" [ref=f2e320] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/637205020878504
+  - listbox "Select year" [ref=f2e677]:
+    - generic [ref=f2e681]:
+      - option "2026" [ref=f2e682] [cursor=pointer]
+      - option "2025" [ref=f2e689] [cursor=pointer]
+      - option "2024" [ref=f2e696] [cursor=pointer]
+      - option "2023" [ref=f2e703] [cursor=pointer]
+      - option "2022" [ref=f2e710] [cursor=pointer]
+      - option "2021" [ref=f2e717] [cursor=pointer]
+      - option "2020" [ref=f2e724] [cursor=pointer]
+      - option "2019" [ref=f2e731] [cursor=pointer]
+      - option "2018" [ref=f2e738] [cursor=pointer]
+      - option "2017" [ref=f2e745] [cursor=pointer]
+      - option "2016" [ref=f2e752] [cursor=pointer]
+      - option "2015" [ref=f2e759] [cursor=pointer]
+      - option "2014" [ref=f2e766] [cursor=pointer]
+      - option "2013" [ref=f2e773] [cursor=pointer]
+      - option "2012" [ref=f2e780] [cursor=pointer]
+      - option "2011" [ref=f2e787] [cursor=pointer]
+      - option "2010" [ref=f2e794] [cursor=pointer]
+      - option "2009" [ref=f2e801] [cursor=pointer]
+      - option "2008" [ref=f2e808] [cursor=pointer]
+      - option "2007" [ref=f2e815] [cursor=pointer]
+      - option "2006" [ref=f2e822] [cursor=pointer]
+      - option "2005" [ref=f2e829] [cursor=pointer]
+      - option "2004" [ref=f2e836] [cursor=pointer]
+      - option "2003" [ref=f2e843] [cursor=pointer]
+      - option "2002" [ref=f2e850] [cursor=pointer]
+      - option "2001" [ref=f2e857] [cursor=pointer]
+      - option "2000" [ref=f2e864] [cursor=pointer]
+      - option "1999" [ref=f2e871] [cursor=pointer]
+      - option "1998" [ref=f2e878] [cursor=pointer]
+      - option "1997" [ref=f2e885] [cursor=pointer]
+      - option "1996" [ref=f2e892] [cursor=pointer]
+      - option "1995" [ref=f2e899] [cursor=pointer]
+      - option "1994" [ref=f2e906] [cursor=pointer]
+      - option "1993" [ref=f2e913] [cursor=pointer]
+      - option "1992" [ref=f2e920] [cursor=pointer]
+      - option "1991" [ref=f2e927] [cursor=pointer]
+      - option "1990" [ref=f2e934] [cursor=pointer]
+      - option "1989" [ref=f2e941] [cursor=pointer]
+      - option "1988" [ref=f2e948] [cursor=pointer]
+      - option "1987" [ref=f2e955] [cursor=pointer]
+      - option "1986" [ref=f2e962] [cursor=pointer]
+      - option "1985" [ref=f2e969] [cursor=pointer]
+      - option "1984" [ref=f2e976] [cursor=pointer]
+      - option "1983" [ref=f2e983] [cursor=pointer]
+      - option "1982" [ref=f2e990] [cursor=pointer]
+      - option "1981" [ref=f2e997] [cursor=pointer]
+      - option "1980" [ref=f2e1004] [cursor=pointer]
+      - option "1979" [ref=f2e1011] [cursor=pointer]
+      - option "1978" [ref=f2e1018] [cursor=pointer]
+      - option "1977" [ref=f2e1025] [cursor=pointer]
+      - option "1976" [ref=f2e1032] [cursor=pointer]
+      - option "1975" [ref=f2e1039] [cursor=pointer]
+      - option "1974" [ref=f2e1046] [cursor=pointer]
+      - option "1973" [ref=f2e1053] [cursor=pointer]
+      - option "1972" [ref=f2e1060] [cursor=pointer]
+      - option "1971" [ref=f2e1067] [cursor=pointer]
+      - option "1970" [ref=f2e1074] [cursor=pointer]
+      - option "1969" [ref=f2e1081] [cursor=pointer]
+      - option "1968" [ref=f2e1088] [cursor=pointer]
+      - option "1967" [ref=f2e1095] [cursor=pointer]
+      - option "1966" [ref=f2e1102] [cursor=pointer]
+      - option "1965" [ref=f2e1109] [cursor=pointer]
+      - option "1964" [ref=f2e1116] [cursor=pointer]
+      - option "1963" [ref=f2e1123] [cursor=pointer]
+      - option "1962" [ref=f2e1130] [cursor=pointer]
+      - option "1961" [ref=f2e1137] [cursor=pointer]
+      - option "1960" [ref=f2e1144] [cursor=pointer]
+      - option "1959" [ref=f2e1151] [cursor=pointer]
+      - option "1958" [ref=f2e1158] [cursor=pointer]
+      - option "1957" [ref=f2e1165] [cursor=pointer]
+      - option "1956" [ref=f2e1172] [cursor=pointer]
+      - option "1955" [ref=f2e1179] [cursor=pointer]
+      - option "1954" [ref=f2e1186] [cursor=pointer]
+      - option "1953" [ref=f2e1193] [cursor=pointer]
+      - option "1952" [ref=f2e1200] [cursor=pointer]
+      - option "1951" [ref=f2e1207] [cursor=pointer]
+      - option "1950" [ref=f2e1214] [cursor=pointer]
+      - option "1949" [ref=f2e1221] [cursor=pointer]
+      - option "1948" [ref=f2e1228] [cursor=pointer]
+      - option "1947" [ref=f2e1235] [cursor=pointer]
+      - option "1946" [ref=f2e1242] [cursor=pointer]
+      - option "1945" [ref=f2e1249] [cursor=pointer]
+      - option "1944" [ref=f2e1256] [cursor=pointer]
+      - option "1943" [ref=f2e1263] [cursor=pointer]
+      - option "1942" [ref=f2e1270] [cursor=pointer]
+      - option "1941" [ref=f2e1277] [cursor=pointer]
+      - option "1940" [ref=f2e1284] [cursor=pointer]
+      - option "1939" [ref=f2e1291] [cursor=pointer]
+      - option "1938" [ref=f2e1298] [cursor=pointer]
+      - option "1937" [ref=f2e1305] [cursor=pointer]
+      - option "1936" [ref=f2e1312] [cursor=pointer]
+      - option "1935" [ref=f2e1319] [cursor=pointer]
+      - option "1934" [ref=f2e1326] [cursor=pointer]
+      - option "1933" [ref=f2e1333] [cursor=pointer]
+      - option "1932" [ref=f2e1340] [cursor=pointer]
+      - option "1931" [ref=f2e1347] [cursor=pointer]
+      - option "1930" [ref=f2e1354] [cursor=pointer]
+      - option "1929" [ref=f2e1361] [cursor=pointer]
+      - option "1928" [ref=f2e1368] [cursor=pointer]
+      - option "1927" [ref=f2e1375] [cursor=pointer]
+      - option "1926" [ref=f2e1382] [cursor=pointer]
+      - option "1925" [ref=f2e1389] [cursor=pointer]
+      - option "1924" [ref=f2e1396] [cursor=pointer]
+      - option "1923" [ref=f2e1403] [cursor=pointer]
+      - option "1922" [ref=f2e1410] [cursor=pointer]
+      - option "1921" [ref=f2e1417] [cursor=pointer]
+      - option "1920" [ref=f2e1424] [cursor=pointer]
+      - option "1919" [ref=f2e1431] [cursor=pointer]
+      - option "1918" [ref=f2e1438] [cursor=pointer]
+      - option "1917" [ref=f2e1445] [cursor=pointer]
+      - option "1916" [ref=f2e1452] [cursor=pointer]
+      - option "1915" [ref=f2e1459] [cursor=pointer]
+      - option "1914" [ref=f2e1466] [cursor=pointer]
+      - option "1913" [ref=f2e1473] [cursor=pointer]
+      - option "1912" [ref=f2e1480] [cursor=pointer]
+      - option "1911" [ref=f2e1487] [cursor=pointer]
+      - option "1910" [ref=f2e1494] [cursor=pointer]
+      - option "1909" [ref=f2e1501] [cursor=pointer]
+      - option "1908" [ref=f2e1508] [cursor=pointer]
+      - option "1907" [ref=f2e1515] [cursor=pointer]
+      - option "1906" [ref=f2e1522] [cursor=pointer]
+      - option "1905" [ref=f2e1529] [cursor=pointer]
+      - option "1904" [ref=f2e1536] [cursor=pointer]
+      - option "1903" [ref=f2e1543] [cursor=pointer]
+      - option "1902" [ref=f2e1550] [cursor=pointer]
+      - option "1901" [ref=f2e1557] [cursor=pointer]
+      - option "1900" [ref=f2e1564] [cursor=pointer]
+      - option "1899" [ref=f2e1571] [cursor=pointer]
+      - option "1898" [ref=f2e1578] [cursor=pointer]
+      - option "1897" [ref=f2e1585] [cursor=pointer]
+      - option "1896" [ref=f2e1592] [cursor=pointer]
+      - option "1895" [ref=f2e1599] [cursor=pointer]
+      - option "1894" [ref=f2e1606] [cursor=pointer]
+      - option "1893" [ref=f2e1613] [cursor=pointer]
+      - option "1892" [ref=f2e1620] [cursor=pointer]
+      - option "1891" [ref=f2e1627] [cursor=pointer]
+      - option "1890" [ref=f2e1634] [cursor=pointer]
+      - option "1889" [ref=f2e1641] [cursor=pointer]
+      - option "1888" [ref=f2e1648] [cursor=pointer]
+      - option "1887" [ref=f2e1655] [cursor=pointer]
+      - option "1886" [ref=f2e1662] [cursor=pointer]
+      - option "1885" [ref=f2e1669] [cursor=pointer]
+      - option "1884" [ref=f2e1676] [cursor=pointer]
+      - option "1883" [ref=f2e1683] [cursor=pointer]
+      - option "1882" [ref=f2e1690] [cursor=pointer]
+      - option "1881" [ref=f2e1697] [cursor=pointer]
+      - option "1880" [ref=f2e1704] [cursor=pointer]
+      - option "1879" [ref=f2e1711] [cursor=pointer]
+      - option "1878" [ref=f2e1718] [cursor=pointer]
+      - option "1877" [ref=f2e1725] [cursor=pointer]
+      - option "1876" [ref=f2e1732] [cursor=pointer]

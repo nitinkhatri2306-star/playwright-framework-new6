@@ -1,0 +1,180 @@
+- generic [ref=f2e8]:
+  - generic [ref=f2e13]:
+    - generic [ref=f2e24]:
+      - button "Back" [ref=f2e27] [cursor=pointer]
+      - main [ref=f2e34]:
+        - generic [ref=f2e37]:
+          - img "Meta logo" [ref=f2e39]
+          - generic [ref=f2e47]:
+            - heading "Get started on Facebook with a Meta account" [level=1] [ref=f2e49]
+            - generic [ref=f2e51]: A Meta Account lets you access multiple Meta technologies, such as Facebook, easily and securely.
+          - generic [ref=f2e54]: All fields are required unless marked as optional.
+          - generic [ref=f2e59]:
+            - generic [ref=f2e60]: Name
+            - generic [ref=f2e68]:
+              - generic [ref=f2e72]:
+                - textbox "First name" [ref=f2e73]: Alex
+                - generic: First name
+              - generic [ref=f2e77]:
+                - textbox "Surname" [ref=f2e78]: Tester
+                - generic: Surname
+          - generic [ref=f2e82]:
+            - generic [ref=f2e86]:
+              - generic [ref=f2e87]: Date of birth
+              - button "Click for more information about entering date of birth" [ref=f2e90] [cursor=pointer]
+            - group "Date of birth" [ref=f2e321]:
+              - combobox "Select day" [expanded] [active] [ref=f2e325] [cursor=pointer]:
+                - generic [ref=f2e326]: Day
+              - combobox "Select month" [ref=f2e333] [cursor=pointer]:
+                - generic [ref=f2e334]: Month
+              - combobox "Select year" [ref=f2e341] [cursor=pointer]:
+                - generic [ref=f2e342]: Year
+          - generic [ref=f2e106]:
+            - generic [ref=f2e110]:
+              - generic [ref=f2e111]: Gender
+              - button "Click for more information about selecting gender" [ref=f2e114] [cursor=pointer]
+            - combobox "Gender" [ref=f2e122] [cursor=pointer]:
+              - generic [ref=f2e123]: Select your gender
+          - generic [ref=f2e129]:
+            - generic [ref=f2e133]:
+              - generic [ref=f2e134]: Mobile number or email address
+              - generic [ref=f2e144]:
+                - textbox "Mobile number or email address" [ref=f2e145]: alex.tester178265@gmail.com
+                - generic: Mobile number or email address
+            - generic [ref=f2e147]:
+              - text: You may receive notifications from us.
+              - link "Learn why we ask for your contact information" [ref=f2e148] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/297947214257999/?helpref=uf_share
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: Password
+            - generic [ref=f2e163]:
+              - textbox "Password" [ref=f2e164]: TestPass!7825
+              - generic: Password
+              - button "Show password" [ref=f2e352] [cursor=pointer]
+          - generic [ref=f2e170]:
+            - generic [ref=f2e173]:
+              - text: People who use our service may have uploaded your contact information to Facebook.
+              - link "Learn more" [ref=f2e174] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/637205020878504
+              - text: .
+            - generic [ref=f2e177]:
+              - text: By tapping Submit, you agree to create an account and to Facebook's
+              - link "Terms" [ref=f2e178] [cursor=pointer]:
+                - /url: https://www.facebook.com/terms.php
+              - text: ","
+              - link "Privacy Policy" [ref=f2e179] [cursor=pointer]:
+                - /url: https://www.facebook.com/policy.php
+              - text: and
+              - link "Cookies Policy" [ref=f2e180] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/cookies
+              - text: .
+            - generic [ref=f2e183]:
+              - text: The
+              - link "Privacy Policy" [ref=f2e184] [cursor=pointer]:
+                - /url: https://www.facebook.com/policy.php
+              - text: describes the ways we can use the information we collect when you create an account. For example, we use this information to provide, personalise and improve our products, including ads.
+          - generic [ref=f2e187]:
+            - button "Submit" [ref=f2e196] [cursor=pointer]
+            - button "I already have an account" [ref=f2e202] [cursor=pointer]
+    - contentinfo [ref=f2e208]:
+      - generic [ref=f2e217]:
+        - generic [ref=f2e219]:
+          - generic [ref=f2e220]: English (UK)
+          - link "हिन्दी" [ref=f2e224] [cursor=pointer]:
+            - /url: "#"
+          - link "اردو" [ref=f2e227] [cursor=pointer]:
+            - /url: "#"
+          - link "ਪੰਜਾਬੀ" [ref=f2e230] [cursor=pointer]:
+            - /url: "#"
+          - link "বাংলা" [ref=f2e233] [cursor=pointer]:
+            - /url: "#"
+          - link "ગુજરાતી" [ref=f2e236] [cursor=pointer]:
+            - /url: "#"
+          - link "मराठी" [ref=f2e239] [cursor=pointer]:
+            - /url: "#"
+          - link "More languages…" [ref=f2e242] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=f2e245]:
+          - link "Sign up" [ref=f2e248] [cursor=pointer]:
+            - /url: https://www.facebook.com/reg/
+          - link "Log in" [ref=f2e251] [cursor=pointer]:
+            - /url: https://www.facebook.com/login/
+          - link "Messenger" [ref=f2e254] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmessenger.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Facebook Lite" [ref=f2e257] [cursor=pointer]:
+            - /url: https://www.facebook.com/lite/
+          - link "Video" [ref=f2e260] [cursor=pointer]:
+            - /url: https://www.facebook.com/watch/
+          - link "Meta Pay" [ref=f2e263] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fabout.meta.com%2Ftechnologies%2Fmeta-pay&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta Store" [ref=f2e266] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta Quest" [ref=f2e269] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fquest%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Ray-Ban Meta" [ref=f2e272] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fai-glasses%2Fray-ban-meta%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Meta AI" [ref=f2e275] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.ai%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Muse" [ref=f2e278] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmuse.ai%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Instagram" [ref=f2e281] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Threads" [ref=f2e284] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.threads.com%2F&h=AUDW9S4v0pkkWnsS-4WBJMNrLAI8v-raKixMzcde-a5AKYVYmhoEaA0Id4Ty5o33CydsW8FHFMjaMc-_fvei5PFQbdRTMjXlSOFymI0RCmvoTWKmxOt-txwQNgRC1ykEqRjXTJTZRt_SCK3ySHWArwYoaX-zsC6hVrTPkw
+          - link "Privacy Policy" [ref=f2e287] [cursor=pointer]:
+            - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_page_footer
+          - link "Privacy Centre" [ref=f2e290] [cursor=pointer]:
+            - /url: https://www.facebook.com/privacy/center/?entry_point=facebook_page_footer
+          - link "About" [ref=f2e293] [cursor=pointer]:
+            - /url: https://www.facebook.com/about/
+          - link "Create ad" [ref=f2e296] [cursor=pointer]:
+            - /url: https://www.facebook.com/ad_campaign/landing.php?placement=pflo&campaign_id=402047449186&nav_source=unknown&extra_1=auto
+          - link "Create Page" [ref=f2e299] [cursor=pointer]:
+            - /url: https://www.facebook.com/pages/create/?ref_type=site_footer
+          - link "Developers" [ref=f2e302] [cursor=pointer]:
+            - /url: https://developers.facebook.com/?ref=pf
+          - link "Careers" [ref=f2e305] [cursor=pointer]:
+            - /url: https://www.facebook.com/careers/?ref=pf
+          - link "Cookies" [ref=f2e308] [cursor=pointer]:
+            - /url: https://www.facebook.com/policies/cookies/
+          - link "AdChoices" [ref=f2e311] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/568137493302217
+          - link "Terms" [ref=f2e314] [cursor=pointer]:
+            - /url: https://www.facebook.com/policies?ref=pf
+          - link "Help" [ref=f2e317] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/?ref=pf
+          - link "Contact uploading and non-users" [ref=f2e320] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/637205020878504
+  - listbox "Select day" [ref=f2e358]:
+    - generic [ref=f2e362]:
+      - option "1" [ref=f2e363] [cursor=pointer]
+      - option "2" [ref=f2e370] [cursor=pointer]
+      - option "3" [ref=f2e377] [cursor=pointer]
+      - option "4" [ref=f2e384] [cursor=pointer]
+      - option "5" [ref=f2e391] [cursor=pointer]
+      - option "6" [ref=f2e398] [cursor=pointer]
+      - option "7" [ref=f2e405] [cursor=pointer]
+      - option "8" [ref=f2e412] [cursor=pointer]
+      - option "9" [ref=f2e419] [cursor=pointer]
+      - option "10" [ref=f2e426] [cursor=pointer]
+      - option "11" [ref=f2e433] [cursor=pointer]
+      - option "12" [ref=f2e440] [cursor=pointer]
+      - option "13" [ref=f2e447] [cursor=pointer]
+      - option "14" [ref=f2e454] [cursor=pointer]
+      - option "15" [ref=f2e461] [cursor=pointer]
+      - option "16" [ref=f2e468] [cursor=pointer]
+      - option "17" [ref=f2e475] [cursor=pointer]
+      - option "18" [ref=f2e482] [cursor=pointer]
+      - option "19" [ref=f2e489] [cursor=pointer]
+      - option "20" [ref=f2e496] [cursor=pointer]
+      - option "21" [ref=f2e503] [cursor=pointer]
+      - option "22" [ref=f2e510] [cursor=pointer]
+      - option "23" [ref=f2e517] [cursor=pointer]
+      - option "24" [ref=f2e524] [cursor=pointer]
+      - option "25" [ref=f2e531] [cursor=pointer]
+      - option "26" [ref=f2e538] [cursor=pointer]
+      - option "27" [ref=f2e545] [cursor=pointer]
+      - option "28" [ref=f2e552] [cursor=pointer]
+      - option "29" [ref=f2e559] [cursor=pointer]
+      - option "30" [ref=f2e566] [cursor=pointer]
+      - option "31" [ref=f2e573] [cursor=pointer]

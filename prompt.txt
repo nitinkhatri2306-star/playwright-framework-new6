@@ -1,0 +1,8 @@
+Install the node js and npm(Ignore if already installed)
+Initialize a Playwright project with JavaScript.
+Install all required dependencies.
+Create a proper folder structure.
+Configure Page Object Model (POM).
+Add reusable utilities, fixtures, test data, and assertions.
+Configure reporting, screenshots, logging, and environment settings.
+Create sample test cases and explain each setup step.

@@ -1,0 +1,39 @@
+- generic [ref=f4e12]:
+  - main [ref=f4e25]:
+    - generic [ref=f4e27]:
+      - generic [ref=f4e30]:
+        - heading "Enter the confirmation code" [level=1] [ref=f4e32]
+        - generic [ref=f4e35]:
+          - text: To confirm your account, enter the 5-digit code that we've sent to
+          - strong [ref=f4e36]: alex.tester178265@gmail.com.
+      - generic [ref=f4e44]:
+        - textbox "Confirmation code" [ref=f4e45]
+        - generic: Confirmation code
+      - generic [ref=f4e48]:
+        - button "Continue" [ref=f4e51] [cursor=pointer]
+        - button "I didn't get the code" [ref=f4e57] [cursor=pointer]
+  - main [ref=f4e66]:
+    - generic [ref=f4e71]:
+      - generic [ref=f4e73]:
+        - generic [ref=f4e74]: English (UK)
+        - button "English (US)" [ref=f4e78] [cursor=pointer]
+        - button "हिन्दी" [ref=f4e81] [cursor=pointer]
+        - button "اردو" [ref=f4e84] [cursor=pointer]
+        - button "ਪੰਜਾਬੀ" [ref=f4e87] [cursor=pointer]
+        - button "বাংলা" [ref=f4e90] [cursor=pointer]
+        - button "ગુજરાતી" [ref=f4e93] [cursor=pointer]
+        - button "More languages…" [ref=f4e96] [cursor=pointer]
+      - separator [ref=f4e99]
+      - generic [ref=f4e102]:
+        - link "About" [ref=f4e105] [cursor=pointer]:
+          - /url: https://www.facebook.com/about/
+        - link "Privacy Policy" [ref=f4e108] [cursor=pointer]:
+          - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_page_footer
+        - link "Cookies" [ref=f4e111] [cursor=pointer]:
+          - /url: https://www.facebook.com/policies/cookies/
+        - link "AdChoices" [ref=f4e114] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/568137493302217
+        - link "Terms" [ref=f4e117] [cursor=pointer]:
+          - /url: https://www.facebook.com/policies?ref=pf
+        - link "Help" [ref=f4e120] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/?ref=pf

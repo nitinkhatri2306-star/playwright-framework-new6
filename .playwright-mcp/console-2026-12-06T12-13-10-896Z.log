@@ -1,0 +1,41 @@
+[     478ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[     478ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0
+[     478ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[     478ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[     478ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    1126ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[    1126ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy and paste something here to enable a Facebook feature or "hack" someone's account, it's a scam and will give them access to your Facebook account. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[    1126ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[    1126ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[    1641ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.xx.fbcdn.net/rsrc.php/v4/yl/r/7LQLGtJ6lPr.js:59
+[   19329ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[   19329ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0
+[   19329ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[   19329ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[   19329ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[   19827ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://www.facebook.com/reg/?entry_point=login:0
+[   20004ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[   20005ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy and paste something here to enable a Facebook feature or "hack" someone's account, it's a scam and will give them access to your Facebook account. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[   20006ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[   20006ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4/y1/r/nRASYboZ5WN.js:254
+[  415922ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[  415922ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0
+[  415922ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[  415922ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[  415922ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[  417195ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4imDo4/yh/l/en_GB-j/I32vurYKRL4AyJPoDPfeY-3EZAYMLiZVg5aQjaXOSlbZ9ovqr3ZSjUdZoxwafcc6AdvHhUtd00cCb8JsQ24xxWSsg4hyK_8ikyVQ5DoKuA3xhK5dyswfbT4GiDhGJc636Vb56vQwpu0wRVlqN5992GLqJY4TGdPXMMkvJz4gJ9mIEURfysB3lc1bQiyv_kkAv_-wGQqL4CQlfMsK3rpABdSecuvbu5ZDaw8EYGz32f8z2z9y83cgkj64dCvoPNk58MtP4-TSrApQrRHeO5blzGlYIj3-b7HzMBdXhi_S_Lry_FcEkA6Z4yWIiGEVZxjqmYesy-xWX1.js:1087
+[  417195ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy and paste something here to enable a Facebook feature or "hack" someone's account, it's a scam and will give them access to your Facebook account. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4imDo4/yh/l/en_GB-j/I32vurYKRL4AyJPoDPfeY-3EZAYMLiZVg5aQjaXOSlbZ9ovqr3ZSjUdZoxwafcc6AdvHhUtd00cCb8JsQ24xxWSsg4hyK_8ikyVQ5DoKuA3xhK5dyswfbT4GiDhGJc636Vb56vQwpu0wRVlqN5992GLqJY4TGdPXMMkvJz4gJ9mIEURfysB3lc1bQiyv_kkAv_-wGQqL4CQlfMsK3rpABdSecuvbu5ZDaw8EYGz32f8z2z9y83cgkj64dCvoPNk58MtP4-TSrApQrRHeO5blzGlYIj3-b7HzMBdXhi_S_Lry_FcEkA6Z4yWIiGEVZxjqmYesy-xWX1.js:1087
+[  417195ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4imDo4/yh/l/en_GB-j/I32vurYKRL4AyJPoDPfeY-3EZAYMLiZVg5aQjaXOSlbZ9ovqr3ZSjUdZoxwafcc6AdvHhUtd00cCb8JsQ24xxWSsg4hyK_8ikyVQ5DoKuA3xhK5dyswfbT4GiDhGJc636Vb56vQwpu0wRVlqN5992GLqJY4TGdPXMMkvJz4gJ9mIEURfysB3lc1bQiyv_kkAv_-wGQqL4CQlfMsK3rpABdSecuvbu5ZDaw8EYGz32f8z2z9y83cgkj64dCvoPNk58MtP4-TSrApQrRHeO5blzGlYIj3-b7HzMBdXhi_S_Lry_FcEkA6Z4yWIiGEVZxjqmYesy-xWX1.js:1087
+[  417195ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4imDo4/yh/l/en_GB-j/I32vurYKRL4AyJPoDPfeY-3EZAYMLiZVg5aQjaXOSlbZ9ovqr3ZSjUdZoxwafcc6AdvHhUtd00cCb8JsQ24xxWSsg4hyK_8ikyVQ5DoKuA3xhK5dyswfbT4GiDhGJc636Vb56vQwpu0wRVlqN5992GLqJY4TGdPXMMkvJz4gJ9mIEURfysB3lc1bQiyv_kkAv_-wGQqL4CQlfMsK3rpABdSecuvbu5ZDaw8EYGz32f8z2z9y83cgkj64dCvoPNk58MtP4-TSrApQrRHeO5blzGlYIj3-b7HzMBdXhi_S_Lry_FcEkA6Z4yWIiGEVZxjqmYesy-xWX1.js:1087

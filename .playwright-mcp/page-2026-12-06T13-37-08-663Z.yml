@@ -1,0 +1,73 @@
+- generic [ref=e1]:
+  - region "Your Privacy Choices" [ref=e2]:
+    - generic [ref=e3]:
+      - tablist [ref=e5]:
+        - tab "Consent" [selected] [ref=e6] [cursor=pointer]
+        - tab "Details" [ref=e7] [cursor=pointer]
+        - tab "About" [ref=e8] [cursor=pointer]
+      - tabpanel "Consent" [ref=e10]:
+        - generic [ref=e13]:
+          - paragraph [ref=e14]
+          - paragraph [ref=e15]:
+            - text: We and our partners use cookies and similar tracking technologies, including those used by third-party partners for advertising and audience matching. Optional technologies require your consent before they activate. We do not activate optional technologies until you make a choice. Click “I Agree” to consent, “Customize” to manage preferences, or “Decline All” to opt out. You may change your preferences at any time via the link in our footer. To learn more, see our
+            - link "Cookie Notice" [ref=e16] [cursor=pointer]:
+              - /url: https://www.constantcontact.com/legal/cookie-notice
+            - text: and
+            - link "Privacy Notice" [ref=e18] [cursor=pointer]:
+              - /url: https://www.constantcontact.com/legal/privacy-notice
+            - text: .
+      - generic [ref=e23]:
+        - button "Decline All" [ref=e24] [cursor=pointer]
+        - button "Customize" [ref=e25] [cursor=pointer]
+        - button "I Agree" [ref=e27] [cursor=pointer]
+  - region "pageContent" [ref=e28]:
+    - region "login-form" [ref=e29]:
+      - link [ref=e31] [cursor=pointer]:
+        - /url: https://www.constantcontact.com
+      - generic [ref=e35]:
+        - heading "Log in to your account" [level=1] [ref=e36]
+        - textbox "Email (or Username)" [active] [ref=e38]
+        - generic [ref=e39]:
+          - textbox "Password" [ref=e40]
+          - paragraph [ref=e41] [cursor=pointer]
+        - button "Log in" [ref=e42] [cursor=pointer]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - checkbox "Stay logged in on this device " [ref=e45]
+            - generic [ref=e46] [cursor=pointer]: Stay logged in on this device 
+          - button "More information about staying signed in on this device" [ref=e47] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e48]: 
+        - paragraph [ref=e49]:
+          - link "Forgot username?" [ref=e50] [cursor=pointer]:
+            - /url: /login/unrecover.sdo
+          - link "Forgot password?" [ref=e51] [cursor=pointer]:
+            - /url: /login/pwreset.sdo
+        - generic [ref=e52]: OR SIGN IN WITH
+        - generic [ref=e53]:
+          - link "Google" [ref=e55] [cursor=pointer]:
+            - /url: "social/google "
+          - link "Apple" [ref=e58] [cursor=pointer]:
+            - /url: "social/apple "
+          - link "Facebook" [ref=e61] [cursor=pointer]:
+            - /url: social/facebook
+        - paragraph [ref=e64]:
+          - text: Don't have an account?
+          - link "Sign up free." [ref=e65] [cursor=pointer]:
+            - /url: https://www.constantcontact.com/signup.jsp
+  - contentinfo [ref=e66]:
+    - generic [ref=e67]:
+      - generic [ref=e68]: © Constant Contact, Inc. 1996-2026
+      - navigation "footer links" [ref=e69]:
+        - link "Terms of Service" [ref=e70] [cursor=pointer]:
+          - /url: https://www.constantcontact.com/legal/terms
+        - link "Acceptable Use Policy" [ref=e71] [cursor=pointer]:
+          - /url: https://www.constantcontact.com/legal/acceptable-use-policy
+        - link "Anti-Spam" [ref=e72] [cursor=pointer]:
+          - /url: https://www.constantcontact.com/legal/anti-spam
+        - link "Privacy Center" [ref=e73] [cursor=pointer]:
+          - /url: https://www.constantcontact.com/legal/privacy-center
+        - link "Vulnerability Disclosure" [ref=e74] [cursor=pointer]:
+          - /url: https://www.constantcontact.com/disclosure
+        - link "Do Not Sell or Share My Personal Information" [ref=e75] [cursor=pointer]:
+          - /url: "#"
+  - iframe [aria-hidden] [ref=e76]
