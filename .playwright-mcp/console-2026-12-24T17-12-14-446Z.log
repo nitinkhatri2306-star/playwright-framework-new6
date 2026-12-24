@@ -1,0 +1,14 @@
+[     512ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :0
+[     513ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'. @ :0
+[     513ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[     513ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :0
+[     513ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :0
+[    3024ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.xx.fbcdn.net/rsrc.php/v4ihiY4/yD/l/en_GB-j/bURAUpa-yJtlxjxeHQDirEW2CT9Ut13g_Ksx_X2s_3Ggl4zhNvbcMkpmwEoWXEVzvNxEiOVqWWyNIBzmalCle-w-EEwig-oPvQQT1W0jHOx4AGI8shKH-1BjyE0ZDK_WdUS_hBMsy0TKXvhDQre0-xbajSXj4zeM6ERymOc7b19nyxr_rruBGGEYFdG-3cg2A1TYpFJkKkLVGwCuNREVn0U3TY8nRA_XM8uy44yDiwkb1NO6WciD1k4L40xLgqVQe8oQ-uK0a-nP0Cv0pPB.js:232
+[    3651ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.xx.fbcdn.net/rsrc.php/v4/yH/r/hQLTHbw3vnn.js:254
+[    3651ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy and paste something here to enable a Facebook feature or "hack" someone's account, it's a scam and will give them access to your Facebook account. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/yH/r/hQLTHbw3vnn.js:254
+[    3651ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.xx.fbcdn.net/rsrc.php/v4/yH/r/hQLTHbw3vnn.js:254
+[    3652ms] [LOG] 
+%c  @ https://static.xx.fbcdn.net/rsrc.php/v4/yH/r/hQLTHbw3vnn.js:254
