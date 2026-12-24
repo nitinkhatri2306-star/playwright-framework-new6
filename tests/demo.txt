@@ -1,1 +1,3 @@
-this is file for merge conflict
+this is file for merge conflictz
+updated by playwright
+fixtures are added in the file and test cases
