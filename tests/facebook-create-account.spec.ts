@@ -44,5 +44,6 @@ test.describe('Facebook account registration', () => {
 
     // Verify the confirmation code screen is visible
     await expect(page.getByText('Enter the confirmation code')).toBeVisible();
+    await page.waitForTimeout(2000);
   });
 });
