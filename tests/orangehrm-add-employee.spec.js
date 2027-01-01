@@ -16,7 +16,7 @@ test('adds an employee and shows their name beside the profile icon', async ({ p
   await page.getByRole('textbox', { name: 'Last Name' }).fill('Kumar');
   await page.getByRole('textbox').nth(4).fill(String(Date.now()).slice(-8));
   await page.getByRole('button', { name: 'Save' }).click();
-  await page.waitForTimeout(1000);
+  await page.waitForTimeout(3000);
  
 
   /*const employeeName = page.getByRole('heading', { name: 'Nitin Kumar' });
